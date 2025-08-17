@@ -1,0 +1,41 @@
+/* Home.css */
+.home {
+  background-color: var(--netflix-black);
+  padding-bottom: var(--spacing-xl);
+}
+
+
+.home > .banner + .row {
+  margin-top: var(--spacing-xl);
+}
+
+/* Responsive design */
+@media (max-width: 1280px) {
+  .home {
+    padding-bottom: var(--spacing-lg);
+  }
+  .home > .banner {
+    margin-bottom: var(--spacing-lg);
+  }
+  .home > .banner + .row {
+    margin-top: var(--spacing-lg);
+  }
+}
+
+@media (max-width: 960px) {
+  .home > .row {
+    margin-bottom: var(--spacing-md);
+  }
+}
+
+@media (max-width: 600px) {
+  .home {
+    padding-bottom: var(--spacing-md);
+  }
+  .home > .banner {
+    margin-bottom: var(--spacing-md);
+  }
+  .home > .banner + .row {
+    margin-top: var(--spacing-md);
+  }
+}

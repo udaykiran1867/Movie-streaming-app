@@ -1,0 +1,136 @@
+.favorites {
+  padding: 32px 0;
+  margin-top: 48px;
+  background: #141414;
+  min-height: 80vh;
+  transition: background 0.3s ease;
+}
+
+.favorites-title {
+  margin-bottom: 28px;
+  color: #fff;
+  font-size: 2rem;
+  font-style: italic;
+  font-weight: 800;
+  letter-spacing: 1px;
+  margin-left: 2vw;
+  transition: color 0.3s ease;
+}
+
+.no-favorites {
+  color: #fff;
+  font-size: 1.2rem;
+  opacity: 0.8;
+  text-align: center;
+  margin-top: 40px;
+  transition: color 0.3s ease;
+}
+
+.favorites-grid {
+  display: flex;
+  flex-direction: row;
+  gap: 40px;
+  overflow-x: auto;
+  padding: 24px 0 24px 2vw;
+  align-items: stretch;
+  margin-bottom: 40px;
+  scroll-snap-type: x mandatory;
+}
+
+.favorite-item {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 260px;
+  max-width: 320px;
+  scroll-snap-align: start;
+}
+
+.remove-button {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  z-index: 20;
+  background-color: #e50914;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 18px;
+  cursor: pointer;
+  z-index: 10;
+  font-weight: 700;
+  font-size: 1rem;
+  transition: background 0.2s, transform 0.2s;
+  box-shadow: 0 2px 8px rgba(229, 9, 20, 0.1);
+}
+
+.remove-button:hover {
+  background: #f40612;
+  transform: scale(1.07);
+}
+
+.remove-button:focus {
+  outline: none;
+  border: 2px solid #fff;
+}
+
+.light-mode .favorites {
+  background: #f5f5f5;
+}
+
+.light-mode .favorites-title,
+.light-mode .no-favorites {
+  color: #232526;
+}
+
+.light-mode .remove-button {
+  border: 2px solid #232526;
+}
+
+@media (max-width: 768px) {
+  .favorites {
+    padding: 24px 0;
+    margin-top: 40px;
+  }
+
+  .favorites-title {
+    font-size: 1.8rem;
+    margin-left: 4vw;
+  }
+
+  .favorites-grid {
+    gap: 24px;
+    padding-left: 4vw;
+  }
+
+  .favorite-item {
+    min-width: 220px;
+  }
+}
+
+@media (max-width: 480px) {
+  .favorites {
+    padding: 20px 0;
+    margin-top: 32px;
+  }
+
+  .favorites-title {
+    font-size: 1.5rem;
+    margin-left: 5vw;
+  }
+
+  .favorites-grid {
+    gap: 16px;
+    padding-left: 5vw;
+  }
+
+  .favorite-item {
+    min-width: 180px;
+  }
+
+  .remove-button {
+    padding: 6px 12px;
+    font-size: 0.9rem;
+  }
+}
